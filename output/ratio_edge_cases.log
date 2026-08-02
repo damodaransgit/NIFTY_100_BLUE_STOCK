@@ -1,0 +1,847 @@
+WARNING [ABB 2012-12]: Computed ROCE 31.2% differs from source 46.0% by >5%
+WARNING [ABB 2014-03]: Computed ROCE 33.9% differs from source 46.0% by >5%
+WARNING [ABB 2015-03]: Computed ROCE 33.3% differs from source 46.0% by >5%
+WARNING [ABB 2016-03]: Computed ROCE 30.5% differs from source 46.0% by >5%
+WARNING [ABB 2017-03]: Computed ROCE 28.7% differs from source 46.0% by >5%
+WARNING [ABB 2018-03]: Computed ROCE 31.0% differs from source 46.0% by >5%
+WARNING [ABB 2019-03]: Computed ROCE 30.1% differs from source 46.0% by >5%
+WARNING [ABB 2020-03]: Computed ROCE 29.0% differs from source 46.0% by >5%
+WARNING [ABB 2021-03]: Computed ROCE 33.5% differs from source 46.0% by >5%
+WARNING [ABB 2022-03]: Computed ROCE 36.4% differs from source 46.0% by >5%
+WARNING [ABB 2023-03]: Computed ROCE 36.5% differs from source 46.0% by >5%
+WARNING [ABB 2024-03]: Computed ROCE 38.4% differs from source 46.0% by >5%
+WARNING [ADANIENSOL 2015-03]: Computed ROCE 0.9% differs from source 9.0% by >5%
+WARNING [ADANIENSOL 2016-03]: Computed ROCE 17.1% differs from source 9.0% by >5%
+WARNING [ADANIENSOL 2017-03]: Computed ROCE 16.6% differs from source 9.0% by >5%
+WARNING [ADANIENSOL 2018-03]: Computed ROCE 17.1% differs from source 9.0% by >5%
+WARNING [ADANIENT 2016-03]: Computed ROCE 5.2% differs from source 11.6% by >5%
+WARNING [ADANIENT 2017-03]: Computed ROCE 5.4% differs from source 11.6% by >5%
+WARNING [ADANIENT 2018-03]: Computed ROCE 6.2% differs from source 11.6% by >5%
+WARNING [ADANIENT 2022-03]: Computed ROCE 5.8% differs from source 11.6% by >5%
+WARNING [ADANIGREEN 2017-03]: Computed ROCE 7.3% differs from source 96.5% by >5%
+WARNING [ADANIGREEN 2018-03]: Computed ROCE 7.5% differs from source 96.5% by >5%
+WARNING [ADANIGREEN 2019-03]: Computed ROCE 11.7% differs from source 96.5% by >5%
+WARNING [ADANIGREEN 2020-03]: Computed ROCE 8.4% differs from source 96.5% by >5%
+WARNING [ADANIGREEN 2021-03]: Computed ROCE 8.5% differs from source 96.5% by >5%
+WARNING [ADANIGREEN 2022-03]: Computed ROCE 6.3% differs from source 96.5% by >5%
+WARNING [ADANIGREEN 2023-03]: Computed ROCE 8.1% differs from source 96.5% by >5%
+WARNING [ADANIGREEN 2024-03]: Computed ROCE 9.8% differs from source 96.5% by >5%
+WARNING [ADANIPOWER 2013-03]: Computed ROCE 2.1% differs from source 32.2% by >5%
+WARNING [ADANIPOWER 2014-03]: Computed ROCE 9.1% differs from source 32.2% by >5%
+WARNING [ADANIPOWER 2015-03]: Computed ROCE 9.3% differs from source 32.2% by >5%
+WARNING [ADANIPOWER 2016-03]: Computed ROCE 14.6% differs from source 32.2% by >5%
+WARNING [ADANIPOWER 2017-03]: Computed ROCE 10.8% differs from source 32.2% by >5%
+WARNING [ADANIPOWER 2018-03]: Computed ROCE 10.1% differs from source 32.2% by >5%
+WARNING [ADANIPOWER 2019-03]: Computed ROCE 9.1% differs from source 32.2% by >5%
+WARNING [ADANIPOWER 2020-03]: Computed ROCE 9.3% differs from source 32.2% by >5%
+WARNING [ADANIPOWER 2021-03]: Computed ROCE 13.2% differs from source 32.2% by >5%
+WARNING [ADANIPOWER 2022-03]: Computed ROCE 14.6% differs from source 32.2% by >5%
+WARNING [ADANIPOWER 2023-03]: Computed ROCE 14.0% differs from source 32.2% by >5%
+WARNING [ADANIPOWER 2024-03]: Computed ROCE 23.4% differs from source 32.2% by >5%
+WARNING [AMBUJACEM 2012-12]: Computed ROCE 27.9% differs from source 12.8% by >5%
+WARNING [AMBUJACEM 2014-12]: Computed ROCE 19.1% differs from source 12.8% by >5%
+WARNING [AMBUJACEM 2017-12]: Computed ROCE 18.6% differs from source 12.8% by >5%
+WARNING [AMBUJACEM 2018-12]: Computed ROCE 17.9% differs from source 12.8% by >5%
+WARNING [AMBUJACEM 2019-12]: Computed ROCE 19.1% differs from source 12.8% by >5%
+WARNING [AMBUJACEM 2020-12]: Computed ROCE 21.6% differs from source 12.8% by >5%
+WARNING [AMBUJACEM 2021-12]: Computed ROCE 24.0% differs from source 12.8% by >5%
+WARNING [APOLLOHOSP 2016-03]: Computed ROCE 11.1% differs from source 17.2% by >5%
+WARNING [APOLLOHOSP 2017-03]: Computed ROCE 11.4% differs from source 17.2% by >5%
+WARNING [APOLLOHOSP 2018-03]: Computed ROCE 12.0% differs from source 17.2% by >5%
+WARNING [APOLLOHOSP 2020-03]: Computed ROCE 22.9% differs from source 17.2% by >5%
+WARNING [APOLLOHOSP 2022-03]: Computed ROCE 22.6% differs from source 17.2% by >5%
+WARNING [ASIANPAINT 2013-03]: Computed ROCE 47.8% differs from source 41.8% by >5%
+WARNING [ASIANPAINT 2017-03]: Computed ROCE 36.7% differs from source 41.8% by >5%
+WARNING [ASIANPAINT 2018-03]: Computed ROCE 35.8% differs from source 41.8% by >5%
+WARNING [ASIANPAINT 2019-03]: Computed ROCE 34.9% differs from source 41.8% by >5%
+WARNING [ASIANPAINT 2021-03]: Computed ROCE 34.9% differs from source 41.8% by >5%
+WARNING [ASIANPAINT 2022-03]: Computed ROCE 31.2% differs from source 41.8% by >5%
+WARNING [ASIANPAINT 2023-03]: Computed ROCE 34.9% differs from source 41.8% by >5%
+WARNING [ASIANPAINT 2024-03]: Computed ROCE 35.8% differs from source 41.8% by >5%
+WARNING [ATGL 2018-03]: Computed ROCE 15.5% differs from source 21.2% by >5%
+WARNING [ATGL 2019-03]: Computed ROCE 30.4% differs from source 21.2% by >5%
+WARNING [ATGL 2020-03]: Computed ROCE 31.3% differs from source 21.2% by >5%
+WARNING [ATGL 2021-03]: Computed ROCE 28.6% differs from source 21.2% by >5%
+INFO [AXISBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [AXISBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [AXISBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [AXISBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [AXISBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [AXISBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [AXISBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [AXISBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [AXISBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [AXISBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [AXISBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [AXISBANK]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJ-AUTO 2013-03]: Computed ROCE 44.7% differs from source 33.5% by >5%
+WARNING [BAJAJ-AUTO 2014-03]: Computed ROCE 40.7% differs from source 33.5% by >5%
+WARNING [BAJAJ-AUTO 2017-03]: Computed ROCE 24.6% differs from source 33.5% by >5%
+WARNING [BAJAJ-AUTO 2018-03]: Computed ROCE 23.6% differs from source 33.5% by >5%
+WARNING [BAJAJ-AUTO 2019-03]: Computed ROCE 22.3% differs from source 33.5% by >5%
+WARNING [BAJAJ-AUTO 2020-03]: Computed ROCE 23.4% differs from source 33.5% by >5%
+WARNING [BAJAJ-AUTO 2021-03]: Computed ROCE 18.0% differs from source 33.5% by >5%
+WARNING [BAJAJ-AUTO 2022-03]: Computed ROCE 17.5% differs from source 33.5% by >5%
+WARNING [BAJAJ-AUTO 2023-03]: Computed ROCE 21.9% differs from source 33.5% by >5%
+WARNING [BAJAJ-AUTO 2024-03]: Computed ROCE 28.4% differs from source 33.5% by >5%
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJFINSV 2014-03]: Computed ROCE 15.6% differs from source 21.1% by >5%
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJFINSV 2015-03]: Computed ROCE 14.7% differs from source 21.1% by >5%
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJFINSV 2016-03]: Computed ROCE 13.6% differs from source 21.1% by >5%
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJFINSV 2017-03]: Computed ROCE 13.5% differs from source 21.1% by >5%
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJFINSV 2018-03]: Computed ROCE 12.5% differs from source 21.1% by >5%
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJFINSV 2019-03]: Computed ROCE 12.2% differs from source 21.1% by >5%
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJFINSV 2020-03]: Computed ROCE 11.5% differs from source 21.1% by >5%
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJFINSV 2021-03]: Computed ROCE 12.0% differs from source 21.1% by >5%
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJFINSV 2022-03]: Computed ROCE 10.7% differs from source 21.1% by >5%
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJFINSV 2023-03]: Computed ROCE 11.5% differs from source 21.1% by >5%
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJFINSV 2024-03]: Computed ROCE 11.7% differs from source 21.1% by >5%
+INFO [BAJAJFINSV]: Applied Financials carve-out for ROCE/Leverage
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJHLDNG 2013-03]: Computed ROCE 3.1% differs from source 13.1% by >5%
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJHLDNG 2014-03]: Computed ROCE 3.3% differs from source 13.1% by >5%
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJHLDNG 2015-03]: Computed ROCE 3.6% differs from source 13.1% by >5%
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJHLDNG 2016-03]: Computed ROCE 2.8% differs from source 13.1% by >5%
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJHLDNG 2017-03]: Computed ROCE 3.5% differs from source 13.1% by >5%
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJHLDNG 2018-03]: Computed ROCE 1.4% differs from source 13.1% by >5%
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJHLDNG 2019-03]: Computed ROCE 1.3% differs from source 13.1% by >5%
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJHLDNG 2020-03]: Computed ROCE 1.1% differs from source 13.1% by >5%
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJHLDNG 2021-03]: Computed ROCE 0.9% differs from source 13.1% by >5%
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJHLDNG 2022-03]: Computed ROCE 0.9% differs from source 13.1% by >5%
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJHLDNG 2023-03]: Computed ROCE 0.9% differs from source 13.1% by >5%
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJAJHLDNG 2024-03]: Computed ROCE 2.9% differs from source 13.1% by >5%
+INFO [BAJAJHLDNG]: Applied Financials carve-out for ROCE/Leverage
+INFO [BAJFINANCE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJFINANCE 2015-03]: Computed ROCE 5.6% differs from source 11.9% by >5%
+INFO [BAJFINANCE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJFINANCE 2016-03]: Computed ROCE 5.3% differs from source 11.9% by >5%
+INFO [BAJFINANCE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJFINANCE 2017-03]: Computed ROCE 5.5% differs from source 11.9% by >5%
+INFO [BAJFINANCE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJFINANCE 2018-03]: Computed ROCE 5.0% differs from source 11.9% by >5%
+INFO [BAJFINANCE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJFINANCE 2019-03]: Computed ROCE 4.5% differs from source 11.9% by >5%
+INFO [BAJFINANCE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJFINANCE 2020-03]: Computed ROCE 5.6% differs from source 11.9% by >5%
+INFO [BAJFINANCE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJFINANCE 2021-03]: Computed ROCE 6.4% differs from source 11.9% by >5%
+INFO [BAJFINANCE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJFINANCE 2022-03]: Computed ROCE 5.7% differs from source 11.9% by >5%
+INFO [BAJFINANCE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJFINANCE 2023-03]: Computed ROCE 4.7% differs from source 11.9% by >5%
+INFO [BAJFINANCE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BAJFINANCE 2024-03]: Computed ROCE 4.4% differs from source 11.9% by >5%
+INFO [BAJFINANCE]: Applied Financials carve-out for ROCE/Leverage
+INFO [BANKBARODA]: Applied Financials carve-out for ROCE/Leverage
+INFO [BANKBARODA]: Applied Financials carve-out for ROCE/Leverage
+INFO [BANKBARODA]: Applied Financials carve-out for ROCE/Leverage
+INFO [BANKBARODA]: Applied Financials carve-out for ROCE/Leverage
+INFO [BANKBARODA]: Applied Financials carve-out for ROCE/Leverage
+INFO [BANKBARODA]: Applied Financials carve-out for ROCE/Leverage
+INFO [BANKBARODA]: Applied Financials carve-out for ROCE/Leverage
+INFO [BANKBARODA]: Applied Financials carve-out for ROCE/Leverage
+INFO [BANKBARODA]: Applied Financials carve-out for ROCE/Leverage
+INFO [BANKBARODA]: Applied Financials carve-out for ROCE/Leverage
+INFO [BANKBARODA]: Applied Financials carve-out for ROCE/Leverage
+INFO [BANKBARODA]: Applied Financials carve-out for ROCE/Leverage
+WARNING [BEL 2013-03]: Computed ROCE 2230.0% differs from source 34.6% by >5%
+WARNING [BEL 2014-03]: Computed ROCE 3303.6% differs from source 34.6% by >5%
+WARNING [BEL 2015-03]: Computed ROCE 3572.7% differs from source 34.6% by >5%
+WARNING [BEL 2016-03]: Computed ROCE 3764.9% differs from source 34.6% by >5%
+WARNING [BEL 2017-03]: Computed ROCE 4072.7% differs from source 34.6% by >5%
+WARNING [BEL 2018-03]: Computed ROCE 2581.0% differs from source 34.6% by >5%
+WARNING [BEL 2019-03]: Computed ROCE 3030.2% differs from source 34.6% by >5%
+WARNING [BEL 2020-03]: Computed ROCE 2786.9% differs from source 34.6% by >5%
+WARNING [BEL 2021-03]: Computed ROCE 2975.9% differs from source 34.6% by >5%
+WARNING [BEL 2022-03]: Computed ROCE 2633.1% differs from source 34.6% by >5%
+WARNING [BEL 2023-03]: Computed ROCE 3587.7% differs from source 34.6% by >5%
+WARNING [BEL 2024-03]: Computed ROCE 3977.2% differs from source 34.6% by >5%
+WARNING [BHARTIARTL 2013-03]: Computed ROCE 19.6% differs from source 13.1% by >5%
+WARNING [BHARTIARTL 2014-03]: Computed ROCE 19.5% differs from source 13.1% by >5%
+WARNING [BHARTIARTL 2015-03]: Computed ROCE 27.3% differs from source 13.1% by >5%
+WARNING [BHARTIARTL 2016-03]: Computed ROCE 20.3% differs from source 13.1% by >5%
+WARNING [BHARTIARTL 2017-03]: Computed ROCE 20.2% differs from source 13.1% by >5%
+WARNING [BHARTIARTL 2021-03]: Computed ROCE 20.4% differs from source 13.1% by >5%
+WARNING [BHARTIARTL 2022-03]: Computed ROCE 24.4% differs from source 13.1% by >5%
+WARNING [BHARTIARTL 2023-03]: Computed ROCE 23.5% differs from source 13.1% by >5%
+WARNING [BHARTIARTL 2024-03]: Computed ROCE 26.3% differs from source 13.1% by >5%
+WARNING [BHEL 2013-03]: Computed ROCE 28.5% differs from source 3.3% by >5%
+WARNING [BHEL 2014-03]: Computed ROCE 12.1% differs from source 3.3% by >5%
+WARNING [BHEL 2016-03]: Computed ROCE -4.2% differs from source 3.3% by >5%
+WARNING [BHEL 2021-03]: Computed ROCE -9.9% differs from source 3.3% by >5%
+WARNING [BOSCHLTD 2015-03]: Computed ROCE 26.6% differs from source 20.6% by >5%
+WARNING [BOSCHLTD 2021-03]: Computed ROCE 11.8% differs from source 20.6% by >5%
+WARNING [BOSCHLTD 2022-03]: Computed ROCE 13.6% differs from source 20.6% by >5%
+WARNING [BPCL 2013-03]: Computed ROCE 13.4% differs from source 32.1% by >5%
+WARNING [BPCL 2014-03]: Computed ROCE 17.9% differs from source 32.1% by >5%
+WARNING [BPCL 2015-03]: Computed ROCE 20.4% differs from source 32.1% by >5%
+WARNING [BPCL 2016-03]: Computed ROCE 25.3% differs from source 32.1% by >5%
+WARNING [BPCL 2017-03]: Computed ROCE 20.7% differs from source 32.1% by >5%
+WARNING [BPCL 2018-03]: Computed ROCE 20.6% differs from source 32.1% by >5%
+WARNING [BPCL 2019-03]: Computed ROCE 18.1% differs from source 32.1% by >5%
+WARNING [BPCL 2020-03]: Computed ROCE 8.8% differs from source 32.1% by >5%
+WARNING [BPCL 2021-03]: Computed ROCE 19.4% differs from source 32.1% by >5%
+WARNING [BPCL 2022-03]: Computed ROCE 16.4% differs from source 32.1% by >5%
+WARNING [BPCL 2023-03]: Computed ROCE 8.9% differs from source 32.1% by >5%
+WARNING [BRITANNIA 2014-03]: Computed ROCE 66.1% differs from source 48.9% by >5%
+WARNING [BRITANNIA 2015-03]: Computed ROCE 62.6% differs from source 48.9% by >5%
+WARNING [BRITANNIA 2016-03]: Computed ROCE 55.1% differs from source 48.9% by >5%
+WARNING [BRITANNIA 2018-03]: Computed ROCE 41.6% differs from source 48.9% by >5%
+WARNING [BRITANNIA 2019-03]: Computed ROCE 39.3% differs from source 48.9% by >5%
+WARNING [BRITANNIA 2020-03]: Computed ROCE 31.0% differs from source 48.9% by >5%
+WARNING [BRITANNIA 2022-03]: Computed ROCE 43.7% differs from source 48.9% by >5%
+WARNING [BRITANNIA 2023-03]: Computed ROCE 43.3% differs from source 48.9% by >5%
+INFO [CANBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [CANBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [CANBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [CANBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [CANBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [CANBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [CANBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [CANBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [CANBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [CANBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [CANBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [CANBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CHOLAFIN 2013-03]: Computed ROCE 4.0% differs from source 10.4% by >5%
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CHOLAFIN 2014-03]: Computed ROCE 4.6% differs from source 10.4% by >5%
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CHOLAFIN 2015-03]: Computed ROCE 4.7% differs from source 10.4% by >5%
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CHOLAFIN 2016-03]: Computed ROCE 4.8% differs from source 10.4% by >5%
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CHOLAFIN 2017-03]: Computed ROCE 4.7% differs from source 10.4% by >5%
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CHOLAFIN 2018-03]: Computed ROCE 3.3% differs from source 10.4% by >5%
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CHOLAFIN 2019-03]: Computed ROCE 2.9% differs from source 10.4% by >5%
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CHOLAFIN 2020-03]: Computed ROCE 3.8% differs from source 10.4% by >5%
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CHOLAFIN 2021-03]: Computed ROCE 4.0% differs from source 10.4% by >5%
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CHOLAFIN 2022-03]: Computed ROCE 3.6% differs from source 10.4% by >5%
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CHOLAFIN 2023-03]: Computed ROCE 3.2% differs from source 10.4% by >5%
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CHOLAFIN 2024-03]: Computed ROCE 3.5% differs from source 10.4% by >5%
+INFO [CHOLAFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [CIPLA 2013-03]: Computed ROCE 60.7% differs from source 22.8% by >5%
+WARNING [CIPLA 2014-03]: Computed ROCE 71.0% differs from source 22.8% by >5%
+WARNING [CIPLA 2015-03]: Computed ROCE 73.4% differs from source 22.8% by >5%
+WARNING [CIPLA 2016-03]: Computed ROCE 67.6% differs from source 22.8% by >5%
+WARNING [CIPLA 2017-03]: Computed ROCE 71.4% differs from source 22.8% by >5%
+WARNING [CIPLA 2018-03]: Computed ROCE 67.3% differs from source 22.8% by >5%
+WARNING [CIPLA 2019-03]: Computed ROCE 68.6% differs from source 22.8% by >5%
+WARNING [CIPLA 2020-03]: Computed ROCE 75.0% differs from source 22.8% by >5%
+WARNING [CIPLA 2021-03]: Computed ROCE 73.3% differs from source 22.8% by >5%
+WARNING [CIPLA 2022-03]: Computed ROCE 78.6% differs from source 22.8% by >5%
+WARNING [CIPLA 2023-03]: Computed ROCE 73.2% differs from source 22.8% by >5%
+WARNING [CIPLA 2024-03]: Computed ROCE 71.5% differs from source 22.8% by >5%
+WARNING [COALINDIA 2013-03]: Computed ROCE 100.9% differs from source 63.6% by >5%
+WARNING [COALINDIA 2014-03]: Computed ROCE 124.1% differs from source 63.6% by >5%
+WARNING [COALINDIA 2015-03]: Computed ROCE 139.3% differs from source 63.6% by >5%
+WARNING [COALINDIA 2016-03]: Computed ROCE 164.2% differs from source 63.6% by >5%
+WARNING [COALINDIA 2017-03]: Computed ROCE 238.7% differs from source 63.6% by >5%
+WARNING [COALINDIA 2018-03]: Computed ROCE 349.8% differs from source 63.6% by >5%
+WARNING [COALINDIA 2019-03]: Computed ROCE 260.2% differs from source 63.6% by >5%
+WARNING [COALINDIA 2020-03]: Computed ROCE 193.1% differs from source 63.6% by >5%
+WARNING [COALINDIA 2021-03]: Computed ROCE 168.4% differs from source 63.6% by >5%
+WARNING [COALINDIA 2022-03]: Computed ROCE 182.2% differs from source 63.6% by >5%
+WARNING [COALINDIA 2023-03]: Computed ROCE 144.3% differs from source 63.6% by >5%
+WARNING [COALINDIA 2024-03]: Computed ROCE 105.7% differs from source 63.6% by >5%
+WARNING [DABUR 2013-03]: Computed ROCE 30.6% differs from source 22.3% by >5%
+WARNING [DABUR 2014-03]: Computed ROCE 34.5% differs from source 22.3% by >5%
+WARNING [DABUR 2015-03]: Computed ROCE 32.3% differs from source 22.3% by >5%
+WARNING [DABUR 2016-03]: Computed ROCE 30.5% differs from source 22.3% by >5%
+WARNING [DABUR 2019-03]: Computed ROCE 27.5% differs from source 22.3% by >5%
+WARNING [DIVISLAB 2013-03]: Computed ROCE 32.2% differs from source 16.5% by >5%
+WARNING [DIVISLAB 2014-03]: Computed ROCE 34.1% differs from source 16.5% by >5%
+WARNING [DIVISLAB 2015-03]: Computed ROCE 33.3% differs from source 16.5% by >5%
+WARNING [DIVISLAB 2016-03]: Computed ROCE 32.8% differs from source 16.5% by >5%
+WARNING [DIVISLAB 2017-03]: Computed ROCE 26.9% differs from source 16.5% by >5%
+WARNING [DIVISLAB 2019-03]: Computed ROCE 26.5% differs from source 16.5% by >5%
+WARNING [DIVISLAB 2020-03]: Computed ROCE 24.8% differs from source 16.5% by >5%
+WARNING [DIVISLAB 2021-03]: Computed ROCE 30.8% differs from source 16.5% by >5%
+WARNING [DIVISLAB 2022-03]: Computed ROCE 33.1% differs from source 16.5% by >5%
+WARNING [DMART 2016-03]: Computed ROCE 24.5% differs from source 19.4% by >5%
+WARNING [DMART 2018-03]: Computed ROCE 26.5% differs from source 19.4% by >5%
+WARNING [DMART 2019-03]: Computed ROCE 26.0% differs from source 19.4% by >5%
+WARNING [DMART 2021-03]: Computed ROCE 13.9% differs from source 19.4% by >5%
+WARNING [DRREDDY 2017-03]: Computed ROCE 14.4% differs from source 26.5% by >5%
+WARNING [DRREDDY 2018-03]: Computed ROCE 13.3% differs from source 26.5% by >5%
+WARNING [DRREDDY 2019-03]: Computed ROCE 17.8% differs from source 26.5% by >5%
+WARNING [DRREDDY 2020-03]: Computed ROCE 13.9% differs from source 26.5% by >5%
+WARNING [DRREDDY 2021-03]: Computed ROCE 18.7% differs from source 26.5% by >5%
+WARNING [DRREDDY 2022-03]: Computed ROCE 16.7% differs from source 26.5% by >5%
+WARNING [EICHERMOT 2014-12]: Computed ROCE 43.4% differs from source 31.1% by >5%
+WARNING [EICHERMOT 2016-03]: Computed ROCE 46.0% differs from source 31.1% by >5%
+WARNING [EICHERMOT 2017-03]: Computed ROCE 39.8% differs from source 31.1% by >5%
+WARNING [EICHERMOT 2018-03]: Computed ROCE 39.1% differs from source 31.1% by >5%
+WARNING [EICHERMOT 2020-03]: Computed ROCE 21.3% differs from source 31.1% by >5%
+WARNING [EICHERMOT 2021-03]: Computed ROCE 15.3% differs from source 31.1% by >5%
+WARNING [EICHERMOT 2022-03]: Computed ROCE 17.1% differs from source 31.1% by >5%
+WARNING [EICHERMOT 2023-03]: Computed ROCE 22.6% differs from source 31.1% by >5%
+WARNING [EICHERMOT 2024-03]: Computed ROCE 23.4% differs from source 31.1% by >5%
+WARNING [GAIL 2019-03]: Computed ROCE 20.6% differs from source 14.7% by >5%
+WARNING [GAIL 2022-03]: Computed ROCE 20.7% differs from source 14.7% by >5%
+WARNING [GAIL 2023-03]: Computed ROCE 9.1% differs from source 14.7% by >5%
+WARNING [GODREJCP 2013-03]: Computed ROCE 17.2% differs from source 26.5% by >5%
+WARNING [GODREJCP 2014-03]: Computed ROCE 19.0% differs from source 26.5% by >5%
+WARNING [GODREJCP 2015-03]: Computed ROCE 19.6% differs from source 26.5% by >5%
+WARNING [GODREJCP 2017-03]: Computed ROCE 20.5% differs from source 26.5% by >5%
+WARNING [GODREJCP 2018-03]: Computed ROCE 21.3% differs from source 26.5% by >5%
+WARNING [GODREJCP 2019-03]: Computed ROCE 20.0% differs from source 26.5% by >5%
+WARNING [GODREJCP 2020-03]: Computed ROCE 18.8% differs from source 26.5% by >5%
+WARNING [GODREJCP 2021-03]: Computed ROCE 21.2% differs from source 26.5% by >5%
+WARNING [GODREJCP 2022-03]: Computed ROCE 18.2% differs from source 26.5% by >5%
+WARNING [GODREJCP 2023-03]: Computed ROCE 16.4% differs from source 26.5% by >5%
+WARNING [GODREJCP 2024-03]: Computed ROCE 18.7% differs from source 26.5% by >5%
+WARNING [GRASIM 2013-03]: Computed ROCE 20.3% differs from source 9.3% by >5%
+WARNING [GRASIM 2014-03]: Computed ROCE 15.7% differs from source 9.3% by >5%
+WARNING [GRASIM 2015-03]: Computed ROCE 14.7% differs from source 9.3% by >5%
+WARNING [GRASIM 2016-03]: Computed ROCE 14.8% differs from source 9.3% by >5%
+WARNING [GRASIM 2017-03]: Computed ROCE 18.2% differs from source 9.3% by >5%
+WARNING [HAL 2016-03]: Computed ROCE 1795.7% differs from source 38.9% by >5%
+WARNING [HAL 2017-03]: Computed ROCE 2397.0% differs from source 38.9% by >5%
+WARNING [HAL 2018-03]: Computed ROCE 2601.5% differs from source 38.9% by >5%
+WARNING [HAL 2019-03]: Computed ROCE 3240.4% differs from source 38.9% by >5%
+WARNING [HAL 2020-03]: Computed ROCE 3485.7% differs from source 38.9% by >5%
+WARNING [HAL 2021-03]: Computed ROCE 3560.7% differs from source 38.9% by >5%
+WARNING [HAL 2022-03]: Computed ROCE 3284.8% differs from source 38.9% by >5%
+WARNING [HAL 2023-03]: Computed ROCE 2977.2% differs from source 38.9% by >5%
+WARNING [HAL 2024-03]: Computed ROCE 3027.6% differs from source 38.9% by >5%
+WARNING [HAVELLS 2015-03]: Computed ROCE 33.7% differs from source 24.4% by >5%
+WARNING [HCLTECH 2013-06]: Computed ROCE 40.0% differs from source 29.6% by >5%
+WARNING [HCLTECH 2014-06]: Computed ROCE 39.1% differs from source 29.6% by >5%
+INFO [HDFCBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [HDFCBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [HDFCBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [HDFCBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [HDFCBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [HDFCBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [HDFCBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [HDFCBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [HDFCBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [HDFCBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [HDFCBANK]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCBANK 2023-03]: Computed ROCE 2.6% differs from source 7.7% by >5%
+INFO [HDFCBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCLIFE 2013-03]: Computed ROCE 1012.3% differs from source 6.6% by >5%
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCLIFE 2014-03]: Computed ROCE 859.0% differs from source 6.6% by >5%
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCLIFE 2015-03]: Computed ROCE 1036.6% differs from source 6.6% by >5%
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCLIFE 2016-03]: Computed ROCE 553.9% differs from source 6.6% by >5%
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCLIFE 2017-03]: Computed ROCE 775.6% differs from source 6.6% by >5%
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCLIFE 2018-03]: Computed ROCE 662.8% differs from source 6.6% by >5%
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCLIFE 2019-03]: Computed ROCE 667.1% differs from source 6.6% by >5%
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCLIFE 2020-03]: Computed ROCE 414.9% differs from source 6.6% by >5%
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCLIFE 2021-03]: Computed ROCE 760.8% differs from source 6.6% by >5%
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCLIFE 2022-03]: Computed ROCE 409.2% differs from source 6.6% by >5%
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCLIFE 2023-03]: Computed ROCE 503.0% differs from source 6.6% by >5%
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HDFCLIFE 2024-03]: Computed ROCE 646.5% differs from source 6.6% by >5%
+INFO [HDFCLIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [HEROMOTOCO 2014-03]: Computed ROCE 367.7% differs from source 29.1% by >5%
+WARNING [HEROMOTOCO 2015-03]: Computed ROCE 361.7% differs from source 29.1% by >5%
+WARNING [HEROMOTOCO 2016-03]: Computed ROCE 265.1% differs from source 29.1% by >5%
+WARNING [HEROMOTOCO 2017-03]: Computed ROCE 227.1% differs from source 29.1% by >5%
+WARNING [HEROMOTOCO 2018-03]: Computed ROCE 222.3% differs from source 29.1% by >5%
+WARNING [HEROMOTOCO 2019-03]: Computed ROCE 215.5% differs from source 29.1% by >5%
+WARNING [HEROMOTOCO 2020-03]: Computed ROCE 169.5% differs from source 29.1% by >5%
+WARNING [HEROMOTOCO 2021-03]: Computed ROCE 168.1% differs from source 29.1% by >5%
+WARNING [HEROMOTOCO 2022-03]: Computed ROCE 159.8% differs from source 29.1% by >5%
+WARNING [HEROMOTOCO 2023-03]: Computed ROCE 174.5% differs from source 29.1% by >5%
+WARNING [HEROMOTOCO 2024-03]: Computed ROCE 177.8% differs from source 29.1% by >5%
+WARNING [HINDALCO 2013-03]: Computed ROCE 78.6% differs from source 11.3% by >5%
+WARNING [HINDALCO 2014-03]: Computed ROCE 75.6% differs from source 11.3% by >5%
+WARNING [HINDALCO 2015-03]: Computed ROCE 89.4% differs from source 11.3% by >5%
+WARNING [HINDALCO 2016-03]: Computed ROCE 84.1% differs from source 11.3% by >5%
+WARNING [HINDALCO 2017-03]: Computed ROCE 80.0% differs from source 11.3% by >5%
+WARNING [HINDALCO 2018-03]: Computed ROCE 94.9% differs from source 11.3% by >5%
+WARNING [HINDALCO 2019-03]: Computed ROCE 104.7% differs from source 11.3% by >5%
+WARNING [HINDALCO 2020-03]: Computed ROCE 81.9% differs from source 11.3% by >5%
+WARNING [HINDALCO 2021-03]: Computed ROCE 85.6% differs from source 11.3% by >5%
+WARNING [HINDALCO 2022-03]: Computed ROCE 116.8% differs from source 11.3% by >5%
+WARNING [HINDALCO 2023-03]: Computed ROCE 129.3% differs from source 11.3% by >5%
+WARNING [HINDALCO 2024-03]: Computed ROCE 118.2% differs from source 11.3% by >5%
+WARNING [HINDUNILVR 2013-03]: Computed ROCE 788.4% differs from source 27.2% by >5%
+WARNING [HINDUNILVR 2014-03]: Computed ROCE 683.1% differs from source 27.2% by >5%
+WARNING [HINDUNILVR 2015-03]: Computed ROCE 652.6% differs from source 27.2% by >5%
+WARNING [HINDUNILVR 2016-03]: Computed ROCE 389.3% differs from source 27.2% by >5%
+WARNING [HINDUNILVR 2017-03]: Computed ROCE 382.2% differs from source 27.2% by >5%
+WARNING [HINDUNILVR 2018-03]: Computed ROCE 385.2% differs from source 27.2% by >5%
+WARNING [HINDUNILVR 2019-03]: Computed ROCE 382.0% differs from source 27.2% by >5%
+WARNING [HINDUNILVR 2020-03]: Computed ROCE 363.6% differs from source 27.2% by >5%
+WARNING [HINDUNILVR 2021-03]: Computed ROCE 74.3% differs from source 27.2% by >5%
+WARNING [HINDUNILVR 2022-03]: Computed ROCE 79.0% differs from source 27.2% by >5%
+WARNING [HINDUNILVR 2023-03]: Computed ROCE 90.1% differs from source 27.2% by >5%
+WARNING [HINDUNILVR 2024-03]: Computed ROCE 89.6% differs from source 27.2% by >5%
+INFO [ICICIBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIGI 2013-03]: Computed ROCE 224.1% differs from source 22.5% by >5%
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIGI 2014-03]: Computed ROCE 191.2% differs from source 22.5% by >5%
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIGI 2015-03]: Computed ROCE 154.4% differs from source 22.5% by >5%
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIGI 2016-03]: Computed ROCE 162.8% differs from source 22.5% by >5%
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIGI 2017-03]: Computed ROCE 150.5% differs from source 22.5% by >5%
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIGI 2018-03]: Computed ROCE 142.7% differs from source 22.5% by >5%
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIGI 2019-03]: Computed ROCE 161.3% differs from source 22.5% by >5%
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIGI 2020-03]: Computed ROCE 147.2% differs from source 22.5% by >5%
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIGI 2021-03]: Computed ROCE 124.8% differs from source 22.5% by >5%
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIGI 2022-03]: Computed ROCE 158.9% differs from source 22.5% by >5%
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIGI 2023-03]: Computed ROCE 158.5% differs from source 22.5% by >5%
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIGI 2024-03]: Computed ROCE 146.3% differs from source 22.5% by >5%
+INFO [ICICIGI]: Applied Financials carve-out for ROCE/Leverage
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIPRULI 2013-03]: Computed ROCE 486.7% differs from source 8.8% by >5%
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIPRULI 2014-03]: Computed ROCE 465.1% differs from source 8.8% by >5%
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIPRULI 2015-03]: Computed ROCE 622.9% differs from source 8.8% by >5%
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIPRULI 2016-03]: Computed ROCE 299.2% differs from source 8.8% by >5%
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIPRULI 2017-03]: Computed ROCE 562.1% differs from source 8.8% by >5%
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIPRULI 2018-03]: Computed ROCE 563.8% differs from source 8.8% by >5%
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIPRULI 2019-03]: Computed ROCE 595.6% differs from source 8.8% by >5%
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIPRULI 2020-03]: Computed ROCE 295.9% differs from source 8.8% by >5%
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIPRULI 2021-03]: Computed ROCE 810.7% differs from source 8.8% by >5%
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIPRULI 2022-03]: Computed ROCE 634.6% differs from source 8.8% by >5%
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIPRULI 2023-03]: Computed ROCE 462.7% differs from source 8.8% by >5%
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ICICIPRULI 2024-03]: Computed ROCE 754.9% differs from source 8.8% by >5%
+INFO [ICICIPRULI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [INDIGO 2013-03]: Computed ROCE 54207.8% differs from source 24.5% by >5%
+WARNING [INDIGO 2014-03]: Computed ROCE 58065.2% differs from source 24.5% by >5%
+WARNING [INDIGO 2015-03]: Computed ROCE 39546.1% differs from source 24.5% by >5%
+WARNING [INDIGO 2016-03]: Computed ROCE 9444.0% differs from source 24.5% by >5%
+WARNING [INDIGO 2017-03]: Computed ROCE 10908.0% differs from source 24.5% by >5%
+WARNING [INDIGO 2018-03]: Computed ROCE 12981.2% differs from source 24.5% by >5%
+WARNING [INDIGO 2019-03]: Computed ROCE 13201.8% differs from source 24.5% by >5%
+WARNING [INDIGO 2020-03]: Computed ROCE 12475.2% differs from source 24.5% by >5%
+WARNING [INDIGO 2021-03]: Computed ROCE 2554.6% differs from source 24.5% by >5%
+WARNING [INDIGO 2022-03]: Computed ROCE 3832.8% differs from source 24.5% by >5%
+WARNING [INDIGO 2023-03]: Computed ROCE 6074.3% differs from source 24.5% by >5%
+WARNING [INDIGO 2024-03]: Computed ROCE 5640.9% differs from source 24.5% by >5%
+INFO [INDUSINDBK]: Applied Financials carve-out for ROCE/Leverage
+WARNING [INDUSINDBK 2013-03]: Computed ROCE 2.7% differs from source 7.9% by >5%
+INFO [INDUSINDBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [INDUSINDBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [INDUSINDBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [INDUSINDBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [INDUSINDBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [INDUSINDBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [INDUSINDBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [INDUSINDBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [INDUSINDBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [INDUSINDBK]: Applied Financials carve-out for ROCE/Leverage
+INFO [INDUSINDBK]: Applied Financials carve-out for ROCE/Leverage
+WARNING [INFY 2013-03]: Computed ROCE 30.4% differs from source 40.0% by >5%
+WARNING [INFY 2014-03]: Computed ROCE 30.1% differs from source 40.0% by >5%
+WARNING [INFY 2015-03]: Computed ROCE 29.3% differs from source 40.0% by >5%
+WARNING [INFY 2016-03]: Computed ROCE 27.7% differs from source 40.0% by >5%
+WARNING [INFY 2017-03]: Computed ROCE 27.0% differs from source 40.0% by >5%
+WARNING [INFY 2018-03]: Computed ROCE 29.0% differs from source 40.0% by >5%
+WARNING [INFY 2019-03]: Computed ROCE 31.1% differs from source 40.0% by >5%
+WARNING [INFY 2020-03]: Computed ROCE 31.8% differs from source 40.0% by >5%
+WARNING [INFY 2021-03]: Computed ROCE 34.1% differs from source 40.0% by >5%
+WARNING [IOC 2013-03]: Computed ROCE 9.1% differs from source 21.3% by >5%
+WARNING [IOC 2014-03]: Computed ROCE 10.6% differs from source 21.3% by >5%
+WARNING [IOC 2015-03]: Computed ROCE 7.9% differs from source 21.3% by >5%
+WARNING [IOC 2016-03]: Computed ROCE 14.8% differs from source 21.3% by >5%
+WARNING [IOC 2020-03]: Computed ROCE 7.1% differs from source 21.3% by >5%
+WARNING [IOC 2023-03]: Computed ROCE 10.6% differs from source 21.3% by >5%
+WARNING [IRCTC 2015-03]: Computed ROCE 34.2% differs from source 53.8% by >5%
+WARNING [IRCTC 2016-03]: Computed ROCE 35.1% differs from source 53.8% by >5%
+WARNING [IRCTC 2017-03]: Computed ROCE 39.9% differs from source 53.8% by >5%
+WARNING [IRCTC 2018-03]: Computed ROCE 28.7% differs from source 53.8% by >5%
+WARNING [IRCTC 2019-03]: Computed ROCE 35.8% differs from source 53.8% by >5%
+WARNING [IRCTC 2021-03]: Computed ROCE 12.2% differs from source 53.8% by >5%
+WARNING [IRCTC 2022-03]: Computed ROCE 44.3% differs from source 53.8% by >5%
+WARNING [IRCTC 2024-03]: Computed ROCE 44.6% differs from source 53.8% by >5%
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+INFO [IRFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [ITC 2013-03]: Computed ROCE 48.2% differs from source 34.8% by >5%
+WARNING [ITC 2014-03]: Computed ROCE 47.6% differs from source 34.8% by >5%
+WARNING [ITC 2015-03]: Computed ROCE 44.5% differs from source 34.8% by >5%
+WARNING [ITC 2020-03]: Computed ROCE 29.5% differs from source 34.8% by >5%
+WARNING [ITC 2021-03]: Computed ROCE 28.2% differs from source 34.8% by >5%
+WARNING [JINDALSTEL 2016-03]: Computed ROCE 4.3% differs from source 13.2% by >5%
+WARNING [JINDALSTEL 2017-03]: Computed ROCE 6.2% differs from source 13.2% by >5%
+WARNING [JINDALSTEL 2022-03]: Computed ROCE 31.6% differs from source 13.2% by >5%
+WARNING [JINDALSTEL 2023-03]: Computed ROCE 19.2% differs from source 13.2% by >5%
+INFO [JIOFIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [JIOFIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [JIOFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [JSWENERGY 2013-03]: Computed ROCE 16.9% differs from source 8.6% by >5%
+WARNING [JSWENERGY 2014-03]: Computed ROCE 19.5% differs from source 8.6% by >5%
+WARNING [JSWENERGY 2015-03]: Computed ROCE 21.6% differs from source 8.6% by >5%
+WARNING [JSWENERGY 2016-03]: Computed ROCE 16.4% differs from source 8.6% by >5%
+WARNING [JSWENERGY 2020-03]: Computed ROCE 13.8% differs from source 8.6% by >5%
+WARNING [JSWSTEEL 2017-03]: Computed ROCE 18.7% differs from source 13.4% by >5%
+WARNING [JSWSTEEL 2018-03]: Computed ROCE 22.1% differs from source 13.4% by >5%
+WARNING [JSWSTEEL 2019-03]: Computed ROCE 23.0% differs from source 13.4% by >5%
+WARNING [JSWSTEEL 2021-03]: Computed ROCE 18.5% differs from source 13.4% by >5%
+WARNING [JSWSTEEL 2022-03]: Computed ROCE 28.0% differs from source 13.4% by >5%
+INFO [KOTAKBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [KOTAKBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [KOTAKBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [KOTAKBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [KOTAKBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [KOTAKBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [KOTAKBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [KOTAKBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [KOTAKBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [KOTAKBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [KOTAKBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [KOTAKBANK]: Applied Financials carve-out for ROCE/Leverage
+INFO [LICI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [LICI 2019-03]: Computed ROCE 2.2% differs from source 63.8% by >5%
+INFO [LICI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [LICI 2020-03]: Computed ROCE -2.7% differs from source 63.8% by >5%
+INFO [LICI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [LICI 2021-03]: Computed ROCE -3.7% differs from source 63.8% by >5%
+INFO [LICI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [LICI 2022-03]: Computed ROCE 29.3% differs from source 63.8% by >5%
+INFO [LICI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [LICI 2023-03]: Computed ROCE 74.0% differs from source 63.8% by >5%
+INFO [LICI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [LICI 2024-03]: Computed ROCE 39.6% differs from source 63.8% by >5%
+INFO [LICI]: Applied Financials carve-out for ROCE/Leverage
+WARNING [LODHA 2018-03]: Computed ROCE 6.1% differs from source 11.1% by >5%
+WARNING [LODHA 2021-03]: Computed ROCE 6.1% differs from source 11.1% by >5%
+WARNING [LT 2013-03]: Computed ROCE 724.3% differs from source 17.2% by >5%
+WARNING [LT 2014-03]: Computed ROCE 819.0% differs from source 17.2% by >5%
+WARNING [LT 2015-03]: Computed ROCE 698.9% differs from source 17.2% by >5%
+WARNING [LT 2016-03]: Computed ROCE 710.4% differs from source 17.2% by >5%
+WARNING [LT 2017-03]: Computed ROCE 528.6% differs from source 17.2% by >5%
+WARNING [LT 2018-03]: Computed ROCE 521.0% differs from source 17.2% by >5%
+WARNING [LT 2019-03]: Computed ROCE 467.3% differs from source 17.2% by >5%
+WARNING [LT 2020-03]: Computed ROCE 388.7% differs from source 17.2% by >5%
+WARNING [LT 2021-03]: Computed ROCE 289.6% differs from source 17.2% by >5%
+WARNING [LT 2022-03]: Computed ROCE 167.2% differs from source 17.2% by >5%
+WARNING [LT 2023-03]: Computed ROCE 149.8% differs from source 17.2% by >5%
+WARNING [LT 2024-03]: Computed ROCE 135.2% differs from source 17.2% by >5%
+WARNING [LTIM 2013-03]: Computed ROCE 55.3% differs from source 34.1% by >5%
+WARNING [LTIM 2014-03]: Computed ROCE 66.7% differs from source 34.1% by >5%
+WARNING [LTIM 2015-03]: Computed ROCE 44.8% differs from source 34.1% by >5%
+WARNING [LTIM 2016-03]: Computed ROCE 47.2% differs from source 34.1% by >5%
+WARNING [LTIM 2017-03]: Computed ROCE 39.1% differs from source 34.1% by >5%
+WARNING [LTIM 2024-03]: Computed ROCE 28.9% differs from source 34.1% by >5%
+WARNING [M&M 2013-03]: Computed ROCE 18.7% differs from source 27.0% by >5%
+WARNING [M&M 2014-03]: Computed ROCE 17.4% differs from source 27.0% by >5%
+WARNING [M&M 2015-03]: Computed ROCE 13.8% differs from source 27.0% by >5%
+WARNING [M&M 2016-03]: Computed ROCE 14.8% differs from source 27.0% by >5%
+WARNING [M&M 2017-03]: Computed ROCE 13.7% differs from source 27.0% by >5%
+WARNING [M&M 2018-03]: Computed ROCE 14.3% differs from source 27.0% by >5%
+WARNING [M&M 2019-03]: Computed ROCE 13.7% differs from source 27.0% by >5%
+WARNING [M&M 2020-03]: Computed ROCE 8.3% differs from source 27.0% by >5%
+WARNING [M&M 2021-03]: Computed ROCE 9.4% differs from source 27.0% by >5%
+WARNING [M&M 2022-03]: Computed ROCE 11.8% differs from source 27.0% by >5%
+WARNING [M&M 2023-03]: Computed ROCE 13.6% differs from source 27.0% by >5%
+WARNING [M&M 2024-03]: Computed ROCE 14.2% differs from source 27.0% by >5%
+WARNING [MARUTI 2016-03]: Computed ROCE 29.3% differs from source 23.7% by >5%
+WARNING [MARUTI 2020-03]: Computed ROCE 14.8% differs from source 23.7% by >5%
+WARNING [MARUTI 2021-03]: Computed ROCE 10.2% differs from source 23.7% by >5%
+WARNING [MARUTI 2022-03]: Computed ROCE 10.3% differs from source 23.7% by >5%
+WARNING [MARUTI 2023-03]: Computed ROCE 17.3% differs from source 23.7% by >5%
+WARNING [MOTHERSON 2013-03]: Computed ROCE 20.6% differs from source 13.7% by >5%
+WARNING [MOTHERSON 2014-03]: Computed ROCE 30.7% differs from source 13.7% by >5%
+WARNING [MOTHERSON 2015-03]: Computed ROCE 33.6% differs from source 13.7% by >5%
+WARNING [MOTHERSON 2016-03]: Computed ROCE 33.9% differs from source 13.7% by >5%
+WARNING [MOTHERSON 2017-03]: Computed ROCE 22.4% differs from source 13.7% by >5%
+WARNING [MOTHERSON 2018-03]: Computed ROCE 25.3% differs from source 13.7% by >5%
+WARNING [MOTHERSON 2019-03]: Computed ROCE 23.8% differs from source 13.7% by >5%
+WARNING [MOTHERSON 2020-03]: Computed ROCE 19.1% differs from source 13.7% by >5%
+WARNING [MOTHERSON 2024-03]: Computed ROCE 20.2% differs from source 13.7% by >5%
+WARNING [NAUKRI 2013-03]: Computed ROCE 19.9% differs from source 3.6% by >5%
+WARNING [NAUKRI 2014-03]: Computed ROCE 14.4% differs from source 3.6% by >5%
+WARNING [NAUKRI 2018-03]: Computed ROCE 10.7% differs from source 3.6% by >5%
+WARNING [NAUKRI 2020-03]: Computed ROCE -15.4% differs from source 3.6% by >5%
+WARNING [NESTLEIND 2013-12]: Computed ROCE 54.8% differs from source 185.4% by >5%
+WARNING [NESTLEIND 2014-12]: Computed ROCE 71.4% differs from source 185.4% by >5%
+WARNING [NESTLEIND 2015-12]: Computed ROCE 54.9% differs from source 185.4% by >5%
+WARNING [NESTLEIND 2016-12]: Computed ROCE 55.8% differs from source 185.4% by >5%
+WARNING [NESTLEIND 2017-12]: Computed ROCE 60.7% differs from source 185.4% by >5%
+WARNING [NESTLEIND 2018-12]: Computed ROCE 70.6% differs from source 185.4% by >5%
+WARNING [NESTLEIND 2019-12]: Computed ROCE 138.9% differs from source 185.4% by >5%
+WARNING [NESTLEIND 2020-12]: Computed ROCE 147.8% differs from source 185.4% by >5%
+WARNING [NESTLEIND 2021-12]: Computed ROCE 161.0% differs from source 185.4% by >5%
+WARNING [NESTLEIND 2022-12]: Computed ROCE 135.8% differs from source 185.4% by >5%
+WARNING [NESTLEIND 2023-12]: Computed ROCE 163.8% differs from source 185.4% by >5%
+WARNING [NESTLEIND 2024-03]: Computed ROCE 157.7% differs from source 185.4% by >5%
+WARNING [ONGC 2013-03]: Computed ROCE 25.1% differs from source 19.7% by >5%
+WARNING [ONGC 2021-03]: Computed ROCE 14.0% differs from source 19.7% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PFC 2013-03]: Computed ROCE 3.7% differs from source 10.0% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PFC 2014-03]: Computed ROCE 4.1% differs from source 10.0% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PFC 2015-03]: Computed ROCE 3.8% differs from source 10.0% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PFC 2016-03]: Computed ROCE 3.9% differs from source 10.0% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PFC 2017-03]: Computed ROCE 2.2% differs from source 10.0% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PFC 2018-03]: Computed ROCE 2.4% differs from source 10.0% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PFC 2019-03]: Computed ROCE 3.0% differs from source 10.0% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PFC 2020-03]: Computed ROCE 2.2% differs from source 10.0% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PFC 2021-03]: Computed ROCE 2.8% differs from source 10.0% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PFC 2022-03]: Computed ROCE 3.2% differs from source 10.0% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PFC 2023-03]: Computed ROCE 3.2% differs from source 10.0% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PFC 2024-03]: Computed ROCE 3.5% differs from source 10.0% by >5%
+INFO [PFC]: Applied Financials carve-out for ROCE/Leverage
+WARNING [PIDILITIND 2016-03]: Computed ROCE 43.2% differs from source 29.7% by >5%
+WARNING [PIDILITIND 2017-03]: Computed ROCE 35.4% differs from source 29.7% by >5%
+WARNING [PIDILITIND 2018-03]: Computed ROCE 36.3% differs from source 29.7% by >5%
+INFO [PNB]: Applied Financials carve-out for ROCE/Leverage
+INFO [PNB]: Applied Financials carve-out for ROCE/Leverage
+INFO [PNB]: Applied Financials carve-out for ROCE/Leverage
+INFO [PNB]: Applied Financials carve-out for ROCE/Leverage
+INFO [PNB]: Applied Financials carve-out for ROCE/Leverage
+INFO [PNB]: Applied Financials carve-out for ROCE/Leverage
+INFO [PNB]: Applied Financials carve-out for ROCE/Leverage
+INFO [PNB]: Applied Financials carve-out for ROCE/Leverage
+INFO [PNB]: Applied Financials carve-out for ROCE/Leverage
+INFO [PNB]: Applied Financials carve-out for ROCE/Leverage
+INFO [PNB]: Applied Financials carve-out for ROCE/Leverage
+INFO [PNB]: Applied Financials carve-out for ROCE/Leverage
+WARNING [POWERGRID 2023-03]: Computed ROCE 18.7% differs from source 13.2% by >5%
+WARNING [POWERGRID 2024-03]: Computed ROCE 18.9% differs from source 13.2% by >5%
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [RECLTD]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SBILIFE 2015-03]: Computed ROCE 19.6% differs from source 13.2% by >5%
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SBILIFE 2016-03]: Computed ROCE 19.4% differs from source 13.2% by >5%
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SBILIFE 2017-03]: Computed ROCE 19.2% differs from source 13.2% by >5%
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SBILIFE 2018-03]: Computed ROCE 20.4% differs from source 13.2% by >5%
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SBILIFE 2019-03]: Computed ROCE 19.5% differs from source 13.2% by >5%
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SBILIFE 2022-03]: Computed ROCE 6.3% differs from source 13.2% by >5%
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SBILIFE 2023-03]: Computed ROCE 0.9% differs from source 13.2% by >5%
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SBILIFE 2024-03]: Computed ROCE 1.7% differs from source 13.2% by >5%
+INFO [SBILIFE]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBIN]: Applied Financials carve-out for ROCE/Leverage
+INFO [SBIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHREECEM 2013-06]: Computed ROCE 30.4% differs from source 14.8% by >5%
+WARNING [SHREECEM 2014-06]: Computed ROCE 23.5% differs from source 14.8% by >5%
+WARNING [SHREECEM 2015-06]: Computed ROCE 21.7% differs from source 14.8% by >5%
+WARNING [SHREECEM 2017-03]: Computed ROCE 28.0% differs from source 14.8% by >5%
+WARNING [SHREECEM 2018-03]: Computed ROCE 20.1% differs from source 14.8% by >5%
+WARNING [SHREECEM 2019-03]: Computed ROCE 22.4% differs from source 14.8% by >5%
+WARNING [SHREECEM 2020-03]: Computed ROCE 23.1% differs from source 14.8% by >5%
+WARNING [SHREECEM 2021-03]: Computed ROCE 23.2% differs from source 14.8% by >5%
+WARNING [SHREECEM 2024-03]: Computed ROCE 20.2% differs from source 14.8% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHRIRAMFIN 2013-03]: Computed ROCE 5.4% differs from source 11.3% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHRIRAMFIN 2014-03]: Computed ROCE 4.2% differs from source 11.3% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHRIRAMFIN 2015-03]: Computed ROCE 3.0% differs from source 11.3% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHRIRAMFIN 2016-03]: Computed ROCE 3.0% differs from source 11.3% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHRIRAMFIN 2017-03]: Computed ROCE 3.1% differs from source 11.3% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHRIRAMFIN 2018-03]: Computed ROCE 4.0% differs from source 11.3% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHRIRAMFIN 2019-03]: Computed ROCE 3.7% differs from source 11.3% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHRIRAMFIN 2020-03]: Computed ROCE 3.2% differs from source 11.3% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHRIRAMFIN 2021-03]: Computed ROCE 2.7% differs from source 11.3% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHRIRAMFIN 2022-03]: Computed ROCE 2.6% differs from source 11.3% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHRIRAMFIN 2023-03]: Computed ROCE 4.2% differs from source 11.3% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SHRIRAMFIN 2024-03]: Computed ROCE 4.3% differs from source 11.3% by >5%
+INFO [SHRIRAMFIN]: Applied Financials carve-out for ROCE/Leverage
+WARNING [SIEMENS 2011-09]: Computed ROCE 30.7% differs from source 25.6% by >5%
+WARNING [SIEMENS 2014-09]: Computed ROCE 2.7% differs from source 25.6% by >5%
+WARNING [SIEMENS 2015-09]: Computed ROCE 19.4% differs from source 25.6% by >5%
+WARNING [SIEMENS 2016-09]: Computed ROCE 15.0% differs from source 25.6% by >5%
+WARNING [SIEMENS 2017-09]: Computed ROCE 13.7% differs from source 25.6% by >5%
+WARNING [SIEMENS 2018-09]: Computed ROCE 16.0% differs from source 25.6% by >5%
+WARNING [SIEMENS 2019-09]: Computed ROCE 16.5% differs from source 25.6% by >5%
+WARNING [SIEMENS 2020-09]: Computed ROCE 10.6% differs from source 25.6% by >5%
+WARNING [SIEMENS 2021-09]: Computed ROCE 14.0% differs from source 25.6% by >5%
+WARNING [SIEMENS 2022-09]: Computed ROCE 15.8% differs from source 25.6% by >5%
+WARNING [SIEMENS 2023-09]: Computed ROCE 18.8% differs from source 25.6% by >5%
+WARNING [SIEMENS 2024-09]: Computed ROCE 19.9% differs from source 25.6% by >5%
+WARNING [SUNPHARMA 2013-03]: Computed ROCE 31.4% differs from source 17.3% by >5%
+WARNING [SUNPHARMA 2014-03]: Computed ROCE 33.2% differs from source 17.3% by >5%
+WARNING [SUNPHARMA 2015-03]: Computed ROCE 22.8% differs from source 17.3% by >5%
+WARNING [SUNPHARMA 2018-03]: Computed ROCE 11.6% differs from source 17.3% by >5%
+WARNING [SUNPHARMA 2019-03]: Computed ROCE 12.3% differs from source 17.3% by >5%
+WARNING [TATACONSUM 2016-03]: Computed ROCE 4.8% differs from source 10.6% by >5%
+WARNING [TATAMOTORS 2013-03]: Computed ROCE 26.9% differs from source 20.1% by >5%
+WARNING [TATAMOTORS 2014-03]: Computed ROCE 27.6% differs from source 20.1% by >5%
+WARNING [TATAMOTORS 2015-03]: Computed ROCE 30.2% differs from source 20.1% by >5%
+WARNING [TATAMOTORS 2016-03]: Computed ROCE 25.9% differs from source 20.1% by >5%
+WARNING [TATAMOTORS 2019-03]: Computed ROCE 14.8% differs from source 20.1% by >5%
+WARNING [TATAMOTORS 2020-03]: Computed ROCE 9.6% differs from source 20.1% by >5%
+WARNING [TATAMOTORS 2022-03]: Computed ROCE 12.9% differs from source 20.1% by >5%
+WARNING [TATAMOTORS 2024-03]: Computed ROCE 31.0% differs from source 20.1% by >5%
+WARNING [TATAPOWER 2016-03]: Computed ROCE 4.2% differs from source 11.1% by >5%
+WARNING [TATAPOWER 2018-03]: Computed ROCE 3.5% differs from source 11.1% by >5%
+WARNING [TATAPOWER 2019-03]: Computed ROCE 4.6% differs from source 11.1% by >5%
+WARNING [TATASTEEL 2014-03]: Computed ROCE 13.2% differs from source 7.0% by >5%
+WARNING [TATASTEEL 2016-03]: Computed ROCE -0.5% differs from source 7.0% by >5%
+WARNING [TATASTEEL 2018-03]: Computed ROCE 14.0% differs from source 7.0% by >5%
+WARNING [TATASTEEL 2019-03]: Computed ROCE 17.3% differs from source 7.0% by >5%
+WARNING [TATASTEEL 2021-03]: Computed ROCE 18.7% differs from source 7.0% by >5%
+WARNING [TATASTEEL 2022-03]: Computed ROCE 33.4% differs from source 7.0% by >5%
+WARNING [TATASTEEL 2023-03]: Computed ROCE 17.2% differs from source 7.0% by >5%
+WARNING [TATASTEEL 2024-03]: Computed ROCE 12.4% differs from source 7.0% by >5%
+WARNING [TCS 2013-03]: Computed ROCE 46.4% differs from source 64.3% by >5%
+WARNING [TCS 2014-03]: Computed ROCE 50.8% differs from source 64.3% by >5%
+WARNING [TCS 2015-03]: Computed ROCE 48.0% differs from source 64.3% by >5%
+WARNING [TCS 2016-03]: Computed ROCE 43.0% differs from source 64.3% by >5%
+WARNING [TCS 2017-03]: Computed ROCE 37.4% differs from source 64.3% by >5%
+WARNING [TCS 2018-03]: Computed ROCE 38.1% differs from source 64.3% by >5%
+WARNING [TCS 2019-03]: Computed ROCE 44.1% differs from source 64.3% by >5%
+WARNING [TCS 2020-03]: Computed ROCE 45.6% differs from source 64.3% by >5%
+WARNING [TCS 2021-03]: Computed ROCE 49.4% differs from source 64.3% by >5%
+WARNING [TCS 2022-03]: Computed ROCE 54.7% differs from source 64.3% by >5%
+WARNING [TECHM 2013-03]: Computed ROCE 20.9% differs from source 11.9% by >5%
+WARNING [TECHM 2014-03]: Computed ROCE 43.7% differs from source 11.9% by >5%
+WARNING [TECHM 2015-03]: Computed ROCE 32.4% differs from source 11.9% by >5%
+WARNING [TECHM 2016-03]: Computed ROCE 27.2% differs from source 11.9% by >5%
+WARNING [TECHM 2017-03]: Computed ROCE 23.5% differs from source 11.9% by >5%
+WARNING [TECHM 2018-03]: Computed ROCE 22.2% differs from source 11.9% by >5%
+WARNING [TECHM 2019-03]: Computed ROCE 28.1% differs from source 11.9% by >5%
+WARNING [TECHM 2020-03]: Computed ROCE 21.6% differs from source 11.9% by >5%
+WARNING [TECHM 2021-03]: Computed ROCE 24.5% differs from source 11.9% by >5%
+WARNING [TECHM 2022-03]: Computed ROCE 27.2% differs from source 11.9% by >5%
+WARNING [TECHM 2023-03]: Computed ROCE 25.3% differs from source 11.9% by >5%
+WARNING [TITAN 2013-03]: Computed ROCE 51.5% differs from source 22.7% by >5%
+WARNING [TITAN 2014-03]: Computed ROCE 31.4% differs from source 22.7% by >5%
+WARNING [TITAN 2015-03]: Computed ROCE 36.2% differs from source 22.7% by >5%
+WARNING [TITAN 2021-03]: Computed ROCE 13.1% differs from source 22.7% by >5%
+WARNING [TORNTPHARM 2013-03]: Computed ROCE 33.0% differs from source 23.2% by >5%
+WARNING [TORNTPHARM 2014-03]: Computed ROCE 31.5% differs from source 23.2% by >5%
+WARNING [TORNTPHARM 2016-03]: Computed ROCE 46.7% differs from source 23.2% by >5%
+WARNING [TORNTPHARM 2018-03]: Computed ROCE 12.2% differs from source 23.2% by >5%
+WARNING [TORNTPHARM 2024-03]: Computed ROCE 31.0% differs from source 23.2% by >5%
+WARNING [TRENT 2013-03]: Computed ROCE 0.3% differs from source 23.8% by >5%
+WARNING [TRENT 2014-03]: Computed ROCE -0.8% differs from source 23.8% by >5%
+WARNING [TRENT 2015-03]: Computed ROCE 5.2% differs from source 23.8% by >5%
+WARNING [TRENT 2016-03]: Computed ROCE 4.8% differs from source 23.8% by >5%
+WARNING [TRENT 2017-03]: Computed ROCE 6.9% differs from source 23.8% by >5%
+WARNING [TRENT 2018-03]: Computed ROCE 10.5% differs from source 23.8% by >5%
+WARNING [TRENT 2019-03]: Computed ROCE 11.3% differs from source 23.8% by >5%
+WARNING [TRENT 2021-03]: Computed ROCE 4.4% differs from source 23.8% by >5%
+WARNING [TRENT 2022-03]: Computed ROCE 8.4% differs from source 23.8% by >5%
+WARNING [TRENT 2023-03]: Computed ROCE 15.8% differs from source 23.8% by >5%
+WARNING [TRENT 2024-03]: Computed ROCE 33.9% differs from source 23.8% by >5%

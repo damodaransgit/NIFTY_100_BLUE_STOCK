@@ -1,0 +1,158 @@
+company_id,type,rule_id,text,confidence_pct
+ADANIENSOL,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+ADANIENT,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+ADANIENT,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+ADANIGREEN,Con,1,Debt-to-equity ratio of 6.4 is elevated for a non-financial company and warrants monitoring,90
+ADANIGREEN,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+ADANIPORTS,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+APOLLOHOSP,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+APOLLOHOSP,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+ASIANPAINT,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+ATGL,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+AXISBANK,Pro,6,Net profit compounding at above 20% over 5 years creates significant shareholder value,90
+AXISBANK,Pro,9,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,85
+AXISBANK,Pro,11,Revenue growing slower than profits shows improving operating leverage and scale benefits,85
+AXISBANK,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+BAJAJ-AUTO,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+BAJAJFINSV,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+BAJAJHLDNG,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+BAJFINANCE,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+BAJFINANCE,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+BANKBARODA,Pro,4,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,85
+BANKBARODA,Pro,6,Net profit compounding at above 20% over 5 years creates significant shareholder value,90
+BANKBARODA,Pro,9,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,85
+BANKBARODA,Pro,10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+BANKBARODA,Pro,11,Revenue growing slower than profits shows improving operating leverage and scale benefits,85
+BANKBARODA,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+BANKBARODA,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+BHARTIARTL,Con,1,Debt-to-equity ratio of 2.6 is elevated for a non-financial company and warrants monitoring,90
+BHEL,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+BHEL,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+BOSCHLTD,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+CANBK,Pro,4,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,85
+CANBK,Pro,6,Net profit compounding at above 20% over 5 years creates significant shareholder value,90
+CANBK,Pro,8,Consistent dividend payout backed by positive free cash flow,75
+CANBK,Pro,9,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,85
+CANBK,Pro,10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+CANBK,Pro,11,Revenue growing slower than profits shows improving operating leverage and scale benefits,85
+CANBK,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+CANBK,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+CHOLAFIN,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+CHOLAFIN,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+CHOLAFIN,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+CIPLA,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+CIPLA,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+COALINDIA,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+COALINDIA,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+DABUR,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+DIVISLAB,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+DIVISLAB,Con,9,Earnings per share declining for 3 consecutive years reflects deteriorating profitability,80
+DLF,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+DRREDDY,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+EICHERMOT,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+GAIL,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+GODREJCP,Con,4,Company reported a net loss in the most recent financial year,95
+GODREJCP,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+GRASIM,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+GRASIM,Con,9,Earnings per share declining for 3 consecutive years reflects deteriorating profitability,80
+GRASIM,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+HAVELLS,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+HCLTECH,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+HDFCBANK,Pro,4,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,85
+HDFCBANK,Pro,6,Net profit compounding at above 20% over 5 years creates significant shareholder value,90
+HDFCBANK,Pro,8,Consistent dividend payout backed by positive free cash flow,75
+HDFCBANK,Pro,9,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,85
+HDFCBANK,Pro,11,Revenue growing slower than profits shows improving operating leverage and scale benefits,85
+HDFCBANK,Con,6,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,90
+HDFCBANK,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+HEROMOTOCO,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+HEROMOTOCO,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+HINDUNILVR,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+ICICIBANK,Pro,4,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,85
+ICICIBANK,Pro,5,Operating profit margin above 25% indicates strong pricing power and cost discipline,80
+ICICIBANK,Pro,6,Net profit compounding at above 20% over 5 years creates significant shareholder value,90
+ICICIBANK,Pro,8,Consistent dividend payout backed by positive free cash flow,75
+ICICIBANK,Pro,9,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,85
+ICICIBANK,Pro,10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+ICICIBANK,Pro,11,Revenue growing slower than profits shows improving operating leverage and scale benefits,85
+ICICIBANK,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+ICICIBANK,Con,6,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,90
+ICICIBANK,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+ICICIGI,Pro,3,Debt-free balance sheet provides financial flexibility and eliminates interest burden,100
+ICICIGI,Pro,7,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+ICICIGI,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+ICICIGI,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+ICICIPRULI,Pro,3,Debt-free balance sheet provides financial flexibility and eliminates interest burden,100
+ICICIPRULI,Pro,7,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+ICICIPRULI,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+INDIGO,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+INDIGO,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+INDUSINDBK,Pro,4,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,85
+INDUSINDBK,Pro,6,Net profit compounding at above 20% over 5 years creates significant shareholder value,90
+INDUSINDBK,Pro,9,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,85
+INDUSINDBK,Pro,10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+INDUSINDBK,Pro,11,Revenue growing slower than profits shows improving operating leverage and scale benefits,85
+INDUSINDBK,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+INDUSINDBK,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+INFY,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+IRCTC,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+IRCTC,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+IRFC,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+IRFC,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+JIOFIN,Pro,3,Debt-free balance sheet provides financial flexibility and eliminates interest burden,100
+JIOFIN,Pro,7,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+JSWENERGY,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+JSWENERGY,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+JSWSTEEL,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+KOTAKBANK,Pro,5,Operating profit margin above 25% indicates strong pricing power and cost discipline,80
+KOTAKBANK,Pro,6,Net profit compounding at above 20% over 5 years creates significant shareholder value,90
+KOTAKBANK,Pro,8,Consistent dividend payout backed by positive free cash flow,75
+KOTAKBANK,Pro,9,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,85
+KOTAKBANK,Pro,10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+KOTAKBANK,Pro,11,Revenue growing slower than profits shows improving operating leverage and scale benefits,85
+KOTAKBANK,Con,6,Interest coverage ratio below 1.5x indicates the company is at risk of not meeting its debt obligations,90
+KOTAKBANK,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+LT,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+LT,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+LTIM,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+LTIM,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+M&M,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+M&M,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+MOTHERSON,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+NHPC,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+NHPC,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+NTPC,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+PFC,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+PIDILITIND,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+PNB,Pro,1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,90
+PNB,Pro,4,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,85
+POWERGRID,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+POWERGRID,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+RECLTD,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+RELIANCE,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+SBILIFE,Pro,3,Debt-free balance sheet provides financial flexibility and eliminates interest burden,100
+SBILIFE,Pro,7,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+SHRIRAMFIN,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+SIEMENS,Pro,7,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+SIEMENS,Pro,8,Consistent dividend payout backed by positive free cash flow,75
+SIEMENS,Pro,9,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,85
+SIEMENS,Pro,10,Return on equity improving for 3 consecutive years shows strengthening business quality,80
+SIEMENS,Pro,11,Revenue growing slower than profits shows improving operating leverage and scale benefits,85
+SUNPHARMA,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+TATACONSUM,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+TATAMOTORS,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+TATAPOWER,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+TATASTEEL,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+TATASTEEL,Con,4,Company reported a net loss in the most recent financial year,95
+TATASTEEL,Con,5,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,85
+TATASTEEL,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+TATASTEEL,Con,9,Earnings per share declining for 3 consecutive years reflects deteriorating profitability,80
+TATASTEEL,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+TCS,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+TECHM,Con,3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,80
+TECHM,Con,9,Earnings per share declining for 3 consecutive years reflects deteriorating profitability,80
+TITAN,Con,1,Debt-to-equity ratio of 2.2 is elevated for a non-financial company and warrants monitoring,90
+TITAN,Con,8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85
+TITAN,Con,11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,90
+TORNTPHARM,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
+TVSMOTOR,Pro,12,Growing asset base funded by internal accruals reflects self-sustaining growth,90
